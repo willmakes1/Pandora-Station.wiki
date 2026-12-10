@@ -1,6 +1,6 @@
 # ARC Benchmarks
 
-Pandora Station's **Trials** window runs visual game experiments with Harley's custom harness. This page describes the application's recorded protocols and metrics. It publishes no benchmark scores or game solutions.
+Pandora Station's **Trials** window runs visual game experiments with its configurable agent harness. Use it to inspect actions and outcomes, rehearse a protocol or compare recorded runs. This page describes the application's recorded protocols and metrics; it publishes no benchmark scores or game solutions.
 
 ## Choose a protocol
 
@@ -8,7 +8,7 @@ Pandora Station's **Trials** window runs visual game experiments with Harley's c
 | --- | --- | --- |
 | **Local practice** | Selected cached games, with configured attempts and optional carryover of the agent's notes and feedback. | A local experiment; state whether attempts were fresh or used learning carryover. |
 | **Offline rehearsal** | The cached game set with the constrained competition-style setup. | An offline rehearsal, not an official server submission. |
-| **Competition protocol · online** | The official service's environments with one shared server scorecard. | A server Competition Mode run using Harley's custom harness; not an ARC Prize verified certification. |
+| **Competition protocol · online** | The official service's environments with one shared server scorecard. | A server Competition Mode run using Pandora's custom harness; not an ARC Prize verified certification. |
 
 Rehearsal and online modes require one model, one attempt per environment, isolated environment memory and no local action cutoff. Online mode requires the operator's own `ARC_API_KEY` in Pandora Station's process environment. No key is included with the release. Service errors do not silently fall back to local practice.
 
@@ -22,6 +22,10 @@ Model inference stays local in all three modes. The online environment service i
 4. Start the run deliberately. **Watch** shows observations and progress; **Results** shows outcomes and recorded metrics. No trial starts merely from opening the window.
 
 Fresh attempts clear working evidence between full attempts. **Carry notes + feedback** retains the agent's own experience within the same model/game batch; it is a learning experiment, not independent repetition. Memory remains isolated across models and environments. Trials pin their configuration and template snapshot. Project work pauses during trials and resumes only when requested.
+
+![Visual trial setup with demonstration data](https://raw.githubusercontent.com/willmakes1/Pandora-Station/main/assets/docs/arc-trials.png)
+
+*Actual setup interface with demonstration data. No trial was started and no benchmark result is shown.*
 
 ## Read results accurately
 
@@ -40,4 +44,4 @@ Use **Results folder** to inspect saved reports. Review report contents before s
 
 Match protocols and inspect configuration differences before interpreting a change. Different attempt counts, learning policies, games, models, observers, hardware or settings can invalidate a simple comparison. Lower raw totals alone do not demonstrate improvement. Saved-report comparisons do not choose a winner, adopt a change or establish a controlled experiment.
 
-See [[Harness]] for the editable graph and instructions, and [[Installation]] for local model setup.
+See [[Harness|Harness]] for the editable graph and instructions, and [[Installation|Installation]] for local model setup.
