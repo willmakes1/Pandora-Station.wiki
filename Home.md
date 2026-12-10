@@ -1,6 +1,6 @@
 # Pandora Station
 
-**A desktop workbench for configurable local AI agents.** Pandora Station brings conversation, memory, tools and visible task progress together in a Python/Qt application for Windows.
+**A desktop workbench for configurable local AI agents.** Pandora Station brings conversation, memory, tools and visible task progress together in a Python/Qt application for Windows and macOS.
 
 **Pandora Station is the platform; HarleyQwen is the starter template**, shown as **Harley** in the app. Change the agent's name, persona and supported models to suit your work. Agents run within Pandora's Harness; arbitrary third-party agent frameworks are not supported as drop-in replacements.
 
@@ -22,12 +22,15 @@ The combination is the focus. Model quality and speed depend on the selected bac
 | I want to… | Start here |
 | --- | --- |
 | Install the app, choose models or repair setup | [Installation](https://github.com/willmakes1/Pandora-Station/wiki/Installation) |
+| Install on Apple Silicon or Intel Mac | [macOS guide](https://github.com/willmakes1/Pandora-Station/wiki/macOS) |
 | Complete a first task and find my files | [Using Pandora Station](https://github.com/willmakes1/Pandora-Station/wiki/Using-Pandora) |
 | Track work or edit workflows, prompts and schemas | [Harness](https://github.com/willmakes1/Pandora-Station/wiki/Harness) |
 | Run visual experiments and compare recorded outcomes | [ARC Benchmarks](https://github.com/willmakes1/Pandora-Station/wiki/ARC-Benchmarks) |
 | Maintain or extend the application with a coding agent | [Coding-agent guide](https://github.com/willmakes1/Pandora-Station/wiki/Agent-Guide) |
 
-For **v0.2.0**, get the [Windows installer or source package](https://github.com/willmakes1/Pandora-Station/releases/tag/v0.2.0) from the release's Downloads section. The project remains under active development.
+Download the [v0.2.1 Mac package](https://github.com/willmakes1/Pandora-Station/releases/download/v0.2.1/Pandora-Station-macOS-v0.2.1.zip), or use the existing [v0.2.0 Windows installer](https://github.com/willmakes1/Pandora-Station/releases/tag/v0.2.0). Windows download links are unchanged. The project remains under active development.
+
+Mac setup uses native Python/Qt and llama.cpp or Ollama, with an optional Lima Linux workspace for isolated Python, Blender and document tools. Mac support does not yet include Windows Strata/CUDA packages, image/mesh-generation runtimes, stock speech installers, host desktop control or Windows email credentials. See the [platform matrix](https://github.com/willmakes1/Pandora-Station/wiki/macOS#supported-paths-and-current-limits) and release notes before choosing your setup.
 
 ## What you can build and inspect
 
