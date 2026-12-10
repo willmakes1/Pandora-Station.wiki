@@ -1,8 +1,15 @@
 # Installation
 
-The packaged installer is the simplest way to set up Pandora Station's desktop app, native runtimes and private execution workspace. This guide covers **v0.2.0**, which remains under active development.
+Choose the installation path for your platform. Pandora Station remains under active development.
 
-You need **Windows x64 with WSL2 support** and internet access for initial setup. GPU support, memory use and speed depend on the selected model, runtime and drivers. Model weights are downloaded separately after you review their sizes.
+| Platform | Package and setup |
+| --- | --- |
+| Windows x64 | The [v0.2.0 Windows installer](https://github.com/willmakes1/Pandora-Station/releases/tag/v0.2.0), with WSL2 workspace setup. These existing links remain supported. |
+| macOS 13+, Apple Silicon or Intel | The [v0.2.1 Mac package](https://github.com/willmakes1/Pandora-Station/releases/download/v0.2.1/Pandora-Station-macOS-v0.2.1.zip), native Python 3.12, and `Pandora.command`. Follow the [Mac guide](https://github.com/willmakes1/Pandora-Station/wiki/macOS), including runtime and Lima workspace steps. |
+
+The sections below describe Windows installation. Mac users should use the linked Mac guide; Windows CUDA/Strata and optional feature installers do not run on macOS.
+
+For the Windows installer, you need **Windows x64 with WSL2 support** and internet access for initial setup. GPU support, memory use and speed depend on the selected model, runtime and drivers. Model weights are downloaded separately after you review their sizes.
 
 ## Install the packaged application
 
@@ -11,7 +18,7 @@ You need **Windows x64 with WSL2 support** and internet access for initial setup
 3. Run **Pandora.cmd** and choose **Install Pandora Station and its workspace**. Review and accept the software terms and proposed downloads.
 4. If prompted to enable WSL, use **Enable WSL** in the launcher. Windows may request administrator approval and a reboot. Afterwards, choose **Repair an installation**.
 5. Open Pandora Station from its desktop shortcut. Open **Models → Setup** to review detected hardware, recommended settings and exact download sizes. Approve the models you want.
-6. Choose a compatible cached reasoning model in **Agent Config**, then open **Harley** and click **Activate**. Send a short question to check that it responds, then try [[your first task|Using-Pandora#complete-a-first-task]].
+6. Choose a compatible cached reasoning model in **Agent Config**, then open **Harley** and click **Activate**. Send a short question to check that it responds, then try [your first task](https://github.com/willmakes1/Pandora-Station/wiki/Using-Pandora#complete-a-first-task).
 
 **Harley** is the workspace name for the HarleyQwen starter template. You can change its name and persona and choose other supported models. The workspace name does not determine which model is loaded.
 
@@ -90,4 +97,4 @@ Close this installation before choosing **Repair an installation** from its inst
 
 Deleting memory, model caches or the work disk is not a routine repair step. Back up important work before deliberate cleanup or disk migration.
 
-Next: [[Using Pandora Station|Using-Pandora]].
+Next: [Using Pandora Station](https://github.com/willmakes1/Pandora-Station/wiki/Using-Pandora).
