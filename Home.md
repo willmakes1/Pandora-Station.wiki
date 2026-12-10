@@ -1,16 +1,39 @@
 # Pandora Station
 
-Pandora Station is a local AI agent workbench for Windows, built with Python and Qt. Harley is the starter agent in the workspace. You can change the agent's name, persona and supported local models.
+**A desktop workbench for configurable local AI agents.** Pandora Station brings conversation, memory, tools and visible task progress together in a Python/Qt application for Windows.
 
-The application brings together conversation, local memory, a character avatar, visible task progress and tools for code, documents, images and Blender/CAD work. Available capabilities depend on the software and models you install.
+**Pandora Station is the platform; HarleyQwen is the starter template**, shown as **Harley** in the app. Change the agent's name, persona and supported models to suit your work. Agents run within Pandora's Harness; arbitrary third-party agent frameworks are not supported as drop-in replacements.
 
-Start with the single **README** supplied with your release package. These pages provide the longer setup and usage guide:
+![Pandora Station workspace with demonstration data](https://raw.githubusercontent.com/willmakes1/Pandora-Station/main/assets/docs/workspace.png)
 
-- [[Installation]] — installer and source setup, optional models and repair.
-- [[Using Pandora Station|Using-Pandora]] — the main views and a first task.
-- [[Harness]] — the Kanban board, graph editor, prompts, schemas and sharing.
-- [[ARC Benchmarks|ARC-Benchmarks]] — visual trial protocols and reading results.
-- [[Coding-agent guide|Agent-Guide]] — source layout, runtime boundaries and maintenance.
+*Actual application UI with demonstration data. No model or tools were running for this capture.*
+
+## Why explore Pandora Station
+
+- **A visible, editable Harness:** inspect the agent's stages and tune supported workflows, instructions and structured tool contracts from the desktop.
+- **Persistent knowledge and skills:** local Kuzu memory supports retrieval across sessions, with reusable skills and project context.
+- **Portable agent behavior:** share Harness configurations without replacing someone else's persona, projects, memories or models.
+- **Evidence and experiments:** inspect execution receipts, checkpoints and prediction/outcome reviews; compare recorded visual trials with their configuration attached.
+
+The combination is the focus. Model quality and speed depend on the selected backend and hardware; these features are not a claim of better benchmark performance than another agent platform.
+
+## Start with your task
+
+| I want to… | Start here |
+| --- | --- |
+| Install the app, choose models or repair setup | [Installation](https://github.com/willmakes1/Pandora-Station/wiki/Installation) |
+| Complete a first task and find my files | [Using Pandora Station](https://github.com/willmakes1/Pandora-Station/wiki/Using-Pandora) |
+| Track work or edit workflows, prompts and schemas | [Harness](https://github.com/willmakes1/Pandora-Station/wiki/Harness) |
+| Run visual experiments and compare recorded outcomes | [ARC Benchmarks](https://github.com/willmakes1/Pandora-Station/wiki/ARC-Benchmarks) |
+| Maintain or extend the application with a coding agent | [Coding-agent guide](https://github.com/willmakes1/Pandora-Station/wiki/Agent-Guide) |
+
+For **v0.2.0**, get the [Windows installer or source package](https://github.com/willmakes1/Pandora-Station/releases/tag/v0.2.0) from the release's Downloads section. The project remains under active development.
+
+## What you can build and inspect
+
+Use local agents for code, documents, spreadsheets, slides, images and Blender/CAD work, with the required software and models installed. Follow tasks in Kanban, inspect outputs in VM Files, and adjust reusable workflows and instructions in the visual Harness. Optional speech and a character avatar share the workspace.
+
+The Trials window adds local visual experiments, offline rehearsal and an optional online competition protocol. Its reports record configuration, outcomes, cost and failures; this wiki publishes no benchmark scores or completed-project claims.
 
 ## What a fresh release contains
 
@@ -18,4 +41,4 @@ Public packages provide the application, approved assets, setup recipes and lice
 
 Preparing a clean release does not mean wiping an existing working installation. Your local data stays separate from the distributable baseline. Use Repair for an existing installation and back up important work before intentional cleanup.
 
-Pandora Station is an experimental preview. Review generated files and their verification evidence before using them. Original code, assets and third-party components have separate license scopes; consult the README and the included license notices.
+Review generated files and their verification evidence before using them. Original code, assets and third-party components have separate license scopes; consult the [repository README](https://github.com/willmakes1/Pandora-Station#data-status-and-licenses) and the included license notices.
