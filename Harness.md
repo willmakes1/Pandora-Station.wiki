@@ -50,4 +50,4 @@ Packages exclude model weights, host implementations, device assignments, person
 
 Import checks contracts, source hashes and compatibility. Conflicting existing definitions are preserved, and new learned skills start disabled. Importing does not execute workflows, download dependencies or start an agenda.
 
-Related: [[Using Pandora Station|Using-Pandora]] · [[ARC Benchmarks|ARC-Benchmarks]].
+Related: [Using Pandora Station](https://github.com/willmakes1/Pandora-Station/wiki/Using-Pandora) · [ARC Benchmarks](https://github.com/willmakes1/Pandora-Station/wiki/ARC-Benchmarks).
