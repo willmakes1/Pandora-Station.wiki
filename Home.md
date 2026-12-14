@@ -1,50 +1,53 @@
-# Pandora Station
+<!-- Generated from docs/guide/Home.md; run tools/build_wiki.py. -->
 
-**A desktop workbench for local AI agents.** Run tasks, follow their progress and shape the tools, memory and workflows behind them.
+# Pandora Station guide
 
-Pandora Station is the platform; **HarleyQwen** is the starter agent template. Change the name, persona and supported local model for your own setup. The Harness provides tool contracts, persistent Kuzu memory, checkpoints, editable workflows and execution evidence.
+Pandora Station is a desktop workbench for local AI agents. Choose a model, give the agent a task, and inspect its files, tools and saved work. Harley is the starter persona; you can rename it or create a separate agent.
 
-![Pandora Station workspace with demonstration data](https://raw.githubusercontent.com/willmakes1/Pandora-Station/main/assets/docs/workspace.png)
+These pages describe **v1.0.0**. Start with the [release notes and downloads](Release-v1.0.0). Earlier [v0.3.0 downloads](https://github.com/willmakes1/Pandora-Station/releases/tag/v0.3.0) remain available with their [version-specific notes](Release-v0.3.0).
 
-*Actual interface with demonstration data, not benchmark results.*
+## Start here
 
-## Get started
-
-| Platform | v0.3.0 download | Guide |
-| --- | --- | --- |
-| Windows x64 + WSL2 | [Windows installer](https://github.com/willmakes1/Pandora-Station/releases/download/v0.3.0/Pandora-Station-Windows-v0.3.0.zip) | [Installation](https://github.com/willmakes1/Pandora-Station/wiki/Installation) |
-| macOS 13+, Apple Silicon or Intel | [Mac package](https://github.com/willmakes1/Pandora-Station/releases/download/v0.3.0/Pandora-Station-macOS-v0.3.0.zip) | [macOS](https://github.com/willmakes1/Pandora-Station/wiki/macOS) |
-| Developers | [Source package](https://github.com/willmakes1/Pandora-Station/releases/download/v0.3.0/Pandora-Station-Source-v0.3.0.zip) | [Coding-agent guide](https://github.com/willmakes1/Pandora-Station/wiki/Agent-Guide) |
-
-Model weights are separate downloads with size review. **Models → Setup** offers Auto, CPU-only and Low-memory starting profiles. Windows uses a WSL2 workspace; Mac uses native Python/Qt with an optional Lima workspace. Linux/WSL local inference configuration is available through separately installed model servers, but there is no complete Linux installer.
-
-## What's new in v0.3.0
-
-- Cleaner Basic/Advanced settings and a reorganized agent workspace.
-- Hardware profiles for small systems and CPU inference.
-- Optional controlled browsing, allowed sites and a live browser monitor.
-- Session-only file analysis and protected browser credential references.
-- Better startup progress, schema diagnostics and model/vision routing.
-
-## Find a guide
-
-| I want to… | Read |
+| I want to… | Open |
 | --- | --- |
-| Complete a first task and inspect files | [Using Pandora Station](https://github.com/willmakes1/Pandora-Station/wiki/Using-Pandora) |
-| Edit workflows, prompts and schemas | [Harness](https://github.com/willmakes1/Pandora-Station/wiki/Harness) |
-| Run visual experiments and compare outcomes | [ARC Benchmarks](https://github.com/willmakes1/Pandora-Station/wiki/ARC-Benchmarks) |
-| Select models, context or devices | [Hardware profiles](https://github.com/willmakes1/Pandora-Station/wiki/Installation#hardware-profiles) |
-| Configure browsing, credentials and private inputs | [Optional browser and private inputs](https://github.com/willmakes1/Pandora-Station/wiki/Using-Pandora#optional-browser-and-private-inputs) |
-| Maintain or extend the app | [Coding-agent guide](https://github.com/willmakes1/Pandora-Station/wiki/Agent-Guide) |
+| Install and send my first task | [Getting started](Getting-Started) · [Windows](Installation) · [macOS](macOS) |
+| See the interface before installing | [Visual tour](Feature-Showcase) |
+| Make software, documents or a CAD design | [Practical workflows](Workflows) |
+| Let the agent research or use a website | [Connections and browser access](Connections) |
+| Understand or edit the agent's workflow | [Harness quickstart](Harness-Quickstart) |
+| Share tools and workflows | [Harness import and export](Harness-Quickstart#share-a-capability) |
+| Back up my agent or create a clean one | [Agents and private backups](Agent-Profiles) |
+| Run visual game experiments | [ARC benchmarks](ARC-Benchmarks) |
+| Find a control or update a running task | [Daily use](Using-Pandora) |
 
-## Work you can build and inspect
+## How the pieces fit
 
-Create code, documents, spreadsheets, slides and Blender/CAD work with the required local software installed. Image, mesh and speech models are optional. Follow tasks in Kanban, inspect files and execution receipts, and share eligible Harness configurations without sharing project memory or model weights.
+```mermaid
+flowchart LR
+    U[Your request] --> A[Pandora agent loop]
+    M[Profile memory and saved work] <--> A
+    A <--> R[Selected model runtime]
+    A --> V[Validate tool call and permissions]
+    V --> S[Separate Linux sandbox<br/>Python, Blender, CAD, documents]
+    V --> W[Allowed web and connected services]
+    V --> G[Optional local image and speech models]
+    S --> E[Saved files and execution results]
+    W --> E
+    G --> E
+    E --> A
+    E --> D[VM Files, Images, Kanban<br/>Progress and Profile sites]
+```
 
-Visual trials record outcomes, moves, time, technical failures and the model/runtime/hardware setup. Local practice, offline rehearsal and online competition mode are distinct. This wiki publishes no benchmark scores or claims of reliable autonomous self-improvement.
+The model proposes actions. Pandora checks the tool contract and permissions, executes the accepted call, and returns the observed result. A saved claim and a successful execution receipt are different evidence; inspect the actual output before relying on it.
 
-## A clean starting point
+## What is useful here
 
-Public packages exclude private projects, generated images, conversations, memories, trial histories, credentials, recordings and model weights. They use a neutral starter persona and do not configure a personal email account or external knowledge source. Preparing a release does not wipe an existing user's installation.
+- **Inspect the harness.** The core map shows the agent loop; supported prompts and settings are editable. Separate workflow graphs connect reusable tool steps.
+- **Keep agents separate.** Each profile has its own identity, memory and projects, with a separately configured sandbox. Installed model files can be reused.
+- **Keep work inspectable.** Task records, saved files, tool receipts and trial reports make it easier to see where progress stopped.
+- **Reuse capabilities.** Harness bundles transfer reviewed workflows, skills and tuning without packaging personal project memories.
+- **Present saved work.** Local Progress and Profile sites use selectable templates, tables and supported artifact previews, reducing the need for HTML-maintenance turns.
 
-The app remains under active development. Platform and model support vary; inspect generated outputs and verification evidence before use. Earlier releases and download URLs remain available. See [release notes](https://github.com/willmakes1/Pandora-Station/releases/tag/v0.3.0) and the [repository's license notes](https://github.com/willmakes1/Pandora-Station#data-status-and-licenses).
+These are application features, not a claim that every model will solve every task. Start with a small deliverable you can check, then increase complexity.
+
+Advanced reference: [Harness mechanisms](Harness) · [Coding-agent guide](Agent-Guide).
