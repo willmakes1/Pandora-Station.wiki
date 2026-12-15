@@ -1,4 +1,4 @@
-**Pandora Station v1.0.0**
+**Pandora Station v1.1.0**
 
 Local agents, visible workflows and private workspaces.
 
@@ -26,8 +26,9 @@ Local agents, visible workflows and private workspaces.
 
 **Releases**
 
+- [v1.1.0](Release-v1.1.0)
 - [v1.0.0](Release-v1.0.0)
 - [v0.3.0](Release-v0.3.0)
 - [v0.2.1](Release-v0.2.1)
 
-[Download v1.0.0](https://github.com/willmakes1/Pandora-Station/releases/tag/v1.0.0) · [Repository](https://github.com/willmakes1/Pandora-Station)
+[Download v1.1.0](https://github.com/willmakes1/Pandora-Station/releases/tag/v1.1.0) · [Repository](https://github.com/willmakes1/Pandora-Station)
