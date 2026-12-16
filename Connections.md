@@ -10,7 +10,7 @@ Pandora's model inference can stay local while the agent uses explicitly enabled
 
 ## Read a website
 
-1. Open **Edit Allowed Sites** and add the domains needed for the task. An empty list permits no sites.
+1. Open **Edit Allowed Sites** and add the domains needed for the task. With the default restriction, an empty list permits no sites.
 2. Enable **Agent Web Access** and acknowledge the access notice.
 3. Give the agent the URL and the question you want answered.
 4. Inspect its cited source and saved result. For visual browsing, open **Agent Browser** to watch the page.
@@ -18,6 +18,8 @@ Pandora's model inference can stay local while the agent uses explicitly enabled
 The agent has structured page/data reading and visual browser tools. It can use page text and controls when those are sufficient, or inspect screenshots when layout matters. Not every action needs another screenshot, and not every website permits automated access.
 
 Search providers and linked source sites each need permission. If a page relies on another login or resource domain, inspect the blocked request before adding that domain. The allowlist applies to the enabled host tools; it does not give agent-written VM scripts unrestricted internet access.
+
+To browse without a domain allowlist, enable **Allow all public domains** and acknowledge the risk notice. This option is off by default and requires **Agent Web Access**. It allows public HTTPS sites even with an empty list; your saved list is retained for when you switch the option off. Browser interaction remains a separate permission. Local/private network protections, site blocking and request pacing still apply. This setting does not expand VM networking or bypass website access controls. Imported agents start with this permission disabled.
 
 ## Allow interaction
 
@@ -52,8 +54,12 @@ Each record needs `id`, `title` and `text` (or `content`). Optional fields inclu
 
 Monolithic JSON is limited to 16 MiB and each JSONL record to 1 MiB. Searches return bounded matching excerpts. Disconnecting the bridge keeps the original export file.
 
+## Connect additional tools
+
+Open **Connectors…** in Connections to inspect built-in tool groups or configure an optional remote MCP tool server. Built-in tools keep their existing permissions. Remote tools need an allowed HTTPS endpoint, explicit tool approval and the relevant web permissions; importing a definition does not grant access. See [supported connections and setup](https://github.com/willmakes1/Pandora-Station/blob/main/docs/CONNECTORS.md).
+
 ## After importing an agent
 
 Reconnect accounts and review allowed sites before resuming saved work. An archive or Harness package does not grant internet or email permission. Review **Settings → Activity** separately: clearing an import pause follows the current Activity settings; enable **Run autonomous activity** only if you want independent background work.
 
-[Guide home](Home) · [Research example](Workflows#research-a-comparison) · [Agent backups](Agent-Profiles)
+[Guide home](Home) · [Research example](Project-Examples#compare-offline-note-apps) · [Agent backups](Agent-Profiles)

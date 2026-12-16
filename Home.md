@@ -4,7 +4,7 @@
 
 Pandora Station is a desktop workbench for local AI agents. Choose a model, give the agent a task, and inspect its files, tools and saved work. Harley is the starter persona; you can rename it or create a separate agent.
 
-These pages describe **v1.1.0**. Start with the [release notes and downloads](Release-v1.1.0). Earlier [v1.0.0 downloads](https://github.com/willmakes1/Pandora-Station/releases/tag/v1.0.0) remain available with their [version-specific notes](Release-v1.0.0).
+These guides cover **v1.2.0**. Start with installation, then choose the tools and workflows you need. [What's new and downloads](Release-v1.2.0).
 
 ## Start here
 
@@ -12,13 +12,32 @@ These pages describe **v1.1.0**. Start with the [release notes and downloads](Re
 | --- | --- |
 | Install and send my first task | [Getting started](Getting-Started) · [Windows](Installation) · [macOS](macOS) |
 | See the interface before installing | [Visual tour](Feature-Showcase) |
-| Make software, documents or a CAD design | [Practical workflows](Workflows) |
+| Plan and follow a project | [Practical workflows](Workflows) |
+| Try a research, CAD or game project | [Three project examples](Project-Examples) |
+| Import a demo and see the result | [Try Orbit Garden](Orbit-Garden) |
+| Code together or play an app in the VM | [Code workspace and live previews](Code-Workspace) |
 | Let the agent research or use a website | [Connections and browser access](Connections) |
 | Understand or edit the agent's workflow | [Harness quickstart](Harness-Quickstart) |
-| Share tools and workflows | [Harness import and export](Harness-Quickstart#share-a-capability) |
+| Review completion, timing and reusable lessons | [Improve](Improve) |
+| Give someone a workflow or complete project | [Sharing: choose, export, import](Sharing) |
 | Back up my agent or create a clean one | [Agents and private backups](Agent-Profiles) |
 | Run visual game experiments | [ARC benchmarks](ARC-Benchmarks) |
 | Find a control or update a running task | [Daily use](Using-Pandora) |
+
+## Tasks, workflows and agents
+
+| Term | What it means | Where to use it |
+| --- | --- | --- |
+| **Task** | The result you want, its current status and saved progress | Kanban board |
+| **Workflow** | Reusable steps connecting tools, branches and checkpoints | Kanban → Harness |
+| **Harness** | The prompts, tools, memory and rules around the model | Core map, prompts/schemas and workflow settings |
+| **Agent profile** | An identity with its own memory, projects and settings | Manage agents |
+
+Start with a task. Use a workflow when you want repeatable steps. Export those steps to share a method, or export a whole project to include its files and context. Use a private agent backup when you want the identity and history too.
+
+[Edit a first workflow →](Harness-Quickstart) · [Choose an export →](Sharing) · [Restore an agent →](Agent-Profiles)
+
+![Choose a Harness, Project Example or private Agent Backup](https://raw.githubusercontent.com/willmakes1/Pandora-Station/main/assets/docs/sharing-guide.svg)
 
 ## How the pieces fit
 
