@@ -1,5 +1,9 @@
 <!-- Generated from docs/guide/Release-v0.3.0.md; run tools/build_wiki.py. -->
 
+# Pandora Station v0.3.0
+
+> **Archived release.** These notes describe an earlier version. [Install v2.0.0](Release-v2.0.0#downloads) · [Release history](Release-v2.0.0#release-history)
+
 Pandora Station v0.3.0 updates the desktop workbench, hardware setup and agent tools. HarleyQwen remains a customizable starter template; public packages start with neutral defaults and no private project data.
 
 ### What's new
@@ -12,17 +16,11 @@ Pandora Station v0.3.0 updates the desktop workbench, hardware setup and agent t
 
 ### Downloads
 
-| Package | Use |
-| --- | --- |
-| [Windows installer](https://github.com/willmakes1/Pandora-Station/releases/download/v0.3.0/Pandora-Station-Windows-v0.3.0.zip) · [SHA-256](https://github.com/willmakes1/Pandora-Station/releases/download/v0.3.0/Pandora-Station-Windows-v0.3.0.zip.sha256) | Windows x64 + WSL2. Extract and run `Pandora.cmd`. |
-| [Mac package](https://github.com/willmakes1/Pandora-Station/releases/download/v0.3.0/Pandora-Station-macOS-v0.3.0.zip) · [SHA-256](https://github.com/willmakes1/Pandora-Station/releases/download/v0.3.0/Pandora-Station-macOS-v0.3.0.zip.sha256) | macOS 13+, native Python 3.12. Start with `bash Pandora.command setup`. |
-| [Source package](https://github.com/willmakes1/Pandora-Station/releases/download/v0.3.0/Pandora-Station-Source-v0.3.0.zip) · [SHA-256](https://github.com/willmakes1/Pandora-Station/releases/download/v0.3.0/Pandora-Station-Source-v0.3.0.zip.sha256) | Reviewed source, guides and platform setup scripts. |
-
-Model weights are not bundled. Review sizes before approving downloads in Models → Setup. The default workspace allowance is 32 GiB; model caches are separate. Speech, independent activity and web interaction start disabled.
+For current packages and setup instructions, use the [v2.0.0 download guide](Release-v2.0.0#downloads).
 
 ### Installation and updates
 
-Read the [Windows/setup guide](Installation) or [Mac guide](macOS). Back up existing data before upgrading; preserve `user_data`, model caches and the workspace. Repair does not resize existing disks. Previous releases and their URLs remain available.
+Read the [Windows/setup guide](Installation) or [Mac guide](macOS). Back up existing data before upgrading; preserve `user_data`, model caches and the workspace. Repair does not resize existing disks.
 
 Mac setup uses local Ollama or native llama.cpp and an optional Lima workspace. Windows Strata/CUDA binaries, stock speech/image/mesh installers, host desktop control and Windows SMTP credentials are not Mac features. Browser credential persistence can use macOS Keychain. Linux/WSL inference settings are supported through local servers; no complete Linux desktop installer is supplied.
 
