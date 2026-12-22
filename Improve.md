@@ -2,7 +2,7 @@
 
 # Review improvements
 
-**The Improve panel is hidden in v2.0.0.** To check an active project, open **Kanban**, select its task and inspect **Checklist**. For coding projects, [Code](Code-Workspace) shows tests, the console and the running build.
+**The Improve panel is hidden in v2.0.1.** To check an active project, open **Kanban**, select its task and inspect **Checklist**. For coding projects, [Code](Code-Workspace) shows tests, the console and the running build.
 
 The sections on adoption and agent tools describe the underlying mechanisms for readers of the original panel's documentation. Check [workflow sharing](Sharing) to reuse a project or method.
 

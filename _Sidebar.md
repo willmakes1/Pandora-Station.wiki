@@ -1,6 +1,6 @@
 **Pandora Station**
 
-[Download v2.0.0](https://github.com/willmakes1/Pandora-Station/releases/tag/v2.0.0) · [What's new](Release-v2.0.0)
+[Download v2.0.1](https://github.com/willmakes1/Pandora-Station/releases/tag/v2.0.1) · [What's new](Release-v2.0.1)
 
 **Start**
 
@@ -24,6 +24,8 @@
 - [Kanban and workflows](Harness-Quickstart)
 - [Share a solution](Sharing)
 - [Agents and backups](Agent-Profiles)
+- [Swarm preview](Swarm)
+- [Pair a text worker](SWARM_SETUP)
 
 **Tune and inspect**
 
