@@ -4,7 +4,7 @@
 
 Pandora Station runs a local AI agent alongside its files, tools and progress. The starter agent is **HarleyQwen**, shown as **Harley** in the sidebar. Change its name in **Persona Lab** or create another profile.
 
-[**Install on Windows**](Installation) · [**Install on Mac**](macOS) · [First session](Getting-Started) · [What's new in 2.0.1](Release-v2.0.1)
+[**Install on Windows**](Installation) · [**Install on Mac**](macOS) · [First session](Getting-Started) · [What's new in 2.1.0](Release-v2.1.0)
 
 ![Main workspace with Prompt on the left and the full-height model stream on the right](https://raw.githubusercontent.com/willmakes1/Pandora-Station/main/assets/docs/station.png)
 
@@ -13,6 +13,8 @@ Pandora Station runs a local AI agent alongside its files, tools and progress. T
 | You want to | Open |
 | --- | --- |
 | Give the agent a task and find its files | [First task](Getting-Started) · [Everyday controls](Using-Pandora) |
+| Choose a Qwen4 download or tune memory use | [Model and runtime settings](Qwen4-Tuning) |
+| Set reasoning effort and read limits | [Effort modes](Qwen4-Tuning#choose-reasoning-effort) · [Limits and context](Limits-and-Context) |
 | Watch an agent code, then play a build | [Mothlight and live previews](Code-Workspace) · [Visual tour](Feature-Showcase) |
 | Import an offline example | [Orbit Garden](Orbit-Garden) |
 | Plan a research, design or coding project | [Workflows](Workflows) · [Three examples](Project-Examples) |
@@ -37,4 +39,4 @@ For a game, the model might propose a file edit. Pandora checks the request agai
 
 Open **Kanban** to see the current task. The **Core map** shows how the built-in stages connect. For repeatable work, use the workflow editor to connect supported operations.
 
-[Harness reference](Harness) · [Limits and context](Limits-and-Context) · [Development guide](Agent-Guide) · [Release history](Release-v2.0.0#release-history)
+[Harness reference](Harness) · [Development guide](Agent-Guide) · [Release history](Release-v2.1.0#release-history)

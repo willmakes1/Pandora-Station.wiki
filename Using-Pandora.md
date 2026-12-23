@@ -24,7 +24,7 @@ The expected values are **32, 212 and -40 degrees Fahrenheit**. These are checks
 | **Your agent's name** | Conversation, the character avatar, state and current activity. The starter name is Harley. |
 | **Kanban** | Tasks, dependencies, verification evidence, the embedded Harness editor and Prompts & schemas. |
 | **Persona Lab** | Persona, tool and voice instructions; personality and state tuning under Advanced. |
-| **Agent Config** | Reasoning model, provider, runtime, context and generation settings. |
+| **Agent Config** | Reasoning model, provider, [runtime and effort](Qwen4-Tuning), [context and generation settings](Limits-and-Context). |
 | **Models** | Installed model availability, optional downloads and runtime setup. |
 | **Memory** | Conversation history, knowledge, skills, project cleanup and memory storage. |
 | **Images** | Image requests, saved work and image or mesh generation settings. |

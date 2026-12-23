@@ -1,6 +1,6 @@
 **Pandora Station**
 
-[Download v2.0.1](https://github.com/willmakes1/Pandora-Station/releases/tag/v2.0.1) · [What's new](Release-v2.0.1)
+[Download v2.1.0](https://github.com/willmakes1/Pandora-Station/releases/tag/v2.1.0) · [What's new](Release-v2.1.0)
 
 **Start**
 
@@ -29,6 +29,7 @@
 
 **Tune and inspect**
 
+- [Qwen4 and reasoning effort](Qwen4-Tuning)
 - [Harness reference](Harness)
 - [Limits and context](Limits-and-Context)
 - [Detailed limits](Limits-Reference)
@@ -36,4 +37,4 @@
 - [ARC benchmarks](ARC-Benchmarks)
 - [Development](Agent-Guide)
 
-[Release history](Release-v2.0.0#release-history) · [Repository](https://github.com/willmakes1/Pandora-Station)
+[Release history](Release-v2.1.0#release-history) · [Repository](https://github.com/willmakes1/Pandora-Station)

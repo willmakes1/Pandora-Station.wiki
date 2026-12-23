@@ -44,7 +44,7 @@ Only the approved text and job details go to the paired endpoint. This preview g
 
 You can use the paired text worker without opening Pandora Station. This is a Python example for developers using OpenHands, OpenClaw or a custom coordinator. It calls the worker directly. It cannot start a desktop Harley session, access a project, or run tools.
 
-1. [Pair a worker](SWARM_SETUP) and verify the host key first. On the coordinator, use the trusted v2.0.1 source folder, Python 3.11 or newer, and the same `PANDORA_TEAM_SSH_CONFIG` setting.
+1. [Pair a worker](SWARM_SETUP) and verify the host key first. Use a trusted copy of the same Pandora Station release on the coordinator, Python 3.11 or newer and the same `PANDORA_TEAM_SSH_CONFIG` setting.
 2. Save the following as `peer_review.py` beside `main.py`. Run it from that trusted directory. Keep the SSH configuration, keys and runner outside any project the calling agent can edit.
 
 ```python
