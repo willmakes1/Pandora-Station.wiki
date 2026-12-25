@@ -46,4 +46,4 @@ In **Agent Config → Basic → Reasoning model**, choose a **Reasoning level**,
 
 Main **OFF** takes priority in both modes. Routine **OFF** only skips thinking on eligible steps. [Token ceilings and separate review rules](Limits-Reference#thinking-and-generation) still apply. Click **Save settings** before starting a [new ARC batch](ARC-Benchmarks#compare-runs).
 
-[Model setup](Installation) · [Limits and context](Limits-and-Context) · [Harness controls](Harness-Quickstart#inspect-model-settings)
+[Model setup](Installation) · [Dory 2.0](Dory2-Engine) · [Limits and context](Limits-and-Context) · [Harness controls](Harness-Quickstart#inspect-model-settings)
