@@ -36,7 +36,7 @@ Select a stage to inspect its supported settings and instructions. The core map 
 
 Web access, website interaction, email and knowledge retrieval have separate controls. Start with no external permissions, then add the sources and accounts needed for a task. Basic settings stay compact; Advanced retains credentials and detailed options.
 
-![Connections page with no external access enabled](https://raw.githubusercontent.com/willmakes1/Pandora-Station/main/assets/docs/settings-connections.png)
+![Connections page with no external access enabled](https://raw.githubusercontent.com/willmakes1/Pandora-Station/v2.2.0/assets/docs/settings-connections.png)
 
 [Set up browser access and credentials](Connections)
 

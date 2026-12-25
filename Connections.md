@@ -4,7 +4,7 @@
 
 **Settings → Connections** controls web access, browser interaction, email and the knowledge bridge independently. Enabling an external source does not change the local inference backend.
 
-![Connections settings with all external access disabled](https://raw.githubusercontent.com/willmakes1/Pandora-Station/main/assets/docs/settings-connections.png)
+![Connections settings with all external access disabled](https://raw.githubusercontent.com/willmakes1/Pandora-Station/v2.2.0/assets/docs/settings-connections.png)
 
 *Actual settings view with clean demonstration values. No domains, accounts or credentials are configured.*
 
